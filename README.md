@@ -40,11 +40,14 @@ start-faust.bat stop     остановить (база сохраняется)
 ## Тесты
 
 ```
-cd jarvis-agent  && .\gradlew.bat test                     137 тестов
-cd jarvis-relay  && .\gradlew.bat test                     37 тестов
-cd jarvis        && .\gradlew.bat :shared:allTests :androidApp:assembleDebug
+cd jarvis-agent  && .\gradlew.bat test -PciLike             203 теста
+cd jarvis-relay  && .\gradlew.bat test                     75 тестов
+cd jarvis        && .\gradlew.bat :shared:testDebugUnitTest :androidApp:assembleDebug   25 тестов протокола
 ```
-(числа — на 22.10.2026)
+(числа — на 23.11.2026; `-PciLike` — как на GitHub: английская локаль и пустой домашний каталог)
+
+Что сделано, что не проверено и что дальше — в [ПЛАН-И-СОСТОЯНИЕ.md](ПЛАН-И-СОСТОЯНИЕ.md)
+(файл передачи между чатами).
 
 ## Правила, которые нельзя нарушать
 
